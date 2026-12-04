@@ -7,7 +7,7 @@ Infrastructure IT • Administration systèmes • DevOps
 
 <p align="center">
   <img src="https://img.shields.io/badge/Diplôme-Bac%2B5-2563EB?style=flat-square" />
-  <img src="https://img.shields.io/badge/Expérience-2_ans-2563EB?style=flat-square" />
+  <img src="https://img.shields.io/badge/Alternance-5_ans-2563EB?style=flat-square" />
   <img src="https://img.shields.io/badge/Localisation-Île--de--France-475569?style=flat-square" />
   <img src="https://img.shields.io/badge/Disponibilité-Recherche_CDI-238636?style=flat-square" />
 </p>
