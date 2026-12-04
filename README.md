@@ -63,7 +63,7 @@ Passionné par les infrastructures informatiques, la virtualisation et l'automat
 |---|---|---|
 | Bac+5 — Architecte des systèmes d'information | INSTA Paris | 2024 – 2026 |
 | Bac+3 — Administrateur d'infrastructures sécurisées | CFA INSTA Paris | 2023 – 2024 |
-| Bac+2) SIO — Option SISR | CFA INSTA Paris | 2020 – 2022 |
+| BTS SIO — option SISR | CFA INSTA Paris | 2020 – 2022 |
 
 ---
 
