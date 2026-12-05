@@ -161,20 +161,3 @@ Mon homelab constitue un environnement d'expérimentation et d'apprentissage dé
 
 ---
 
-## 🎯 Objectifs professionnels
-
-Je souhaite évoluer dans les métiers suivants :
-
-- Ingénieur infrastructure
-- Ingénieur systèmes et réseaux
-- Administrateur systèmes Linux
-- Ingénieur middleware
-- Ingénieur de production informatique
-- Ingénieur DevOps junior
-- Ingénieur Cloud junior
-- Ingénieur automatisation IT
-- Ingénieur supervision et observabilité
-
----
-
-
