@@ -91,11 +91,11 @@ Autres environnements abordés au cours de mon parcours : VMware, Nutanix, Hyper
 
 ## Formation
 
-| Diplôme | Établissement | Période |
-|---|---|---|
-| Bac+5 Architecte des systèmes d'information | INSTA Paris | 2024 – 2026 |
-| Bac+3 Administrateur d'infrastructures sécurisées | CFA INSTA Paris | 2023 – 2024 |
-| BTS SIO, option SISR | CFA INSTA Paris | 2020 – 2022 |
+| Diplôme | Période |
+|---|---|
+| **Bac+5** Architecte des systèmes d'information<br>INSTA Paris | 2024 – 2026 |
+| **Bac+3** Administrateur d'infrastructures sécurisées<br>CFA INSTA Paris | 2023 – 2024 |
+| **BTS SIO**, option SISR<br>CFA INSTA Paris | 2020 – 2022 |
 
 ## Contact
 
