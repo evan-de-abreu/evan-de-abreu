@@ -1,102 +1,97 @@
-# Evan De Abreu
+<h1><img src="assets/banniere.svg" alt="Evan De Abreu, ingénieur infrastructure, systèmes et production informatique" width="100%"></h1>
 
-**Ingénieur infrastructure, systèmes et production informatique**
+Profil junior, diplômé **Bac+5** en architecture des systèmes d'information, avec **près de cinq ans d'alternance en banque** : BNP Paribas (BP²I), Crédit Agricole d'Île-de-France, Banque de France. J'y suis passé du support utilisateur à l'administration middleware. Chez moi, j'exploite une infrastructure complète sous Proxmox VE.
 
-Diplômé Bac+5 en informatique, avec cinq années d'alternance dans le secteur bancaire (BNP Paribas, Crédit Agricole, Banque de France). J'administre des systèmes et du middleware, et j'exploite ma propre infrastructure sous Proxmox VE.
+**Je recherche un CDI en Île-de-France** : infrastructure, administration systèmes, production informatique ou middleware.
 
-> **Je recherche un CDI en Île-de-France** : infrastructure IT, administration systèmes, production informatique, middleware, DevOps.
+<a href="https://portfolio.evan-home.fr/"><img src="assets/liens/portfolio.svg" alt="Portfolio" height="38"></a>
+<a href="https://www.linkedin.com/in/evan-de-abreu-6a2459182"><img src="assets/liens/linkedin.svg" alt="LinkedIn" height="38"></a>
+<a href="https://portfolio.evan-home.fr/identite/cv-evan-de-abreu.pdf"><img src="assets/liens/cv.svg" alt="CV au format PDF" height="38"></a>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-portfolio.evan--home.fr-1F2937?style=flat-square)](https://portfolio.evan-home.fr/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Me_contacter-0A66C2?style=flat-square)](https://www.linkedin.com/in/evan-de-abreu-6a2459182)
-[![CV](https://img.shields.io/badge/CV-PDF-475569?style=flat-square)](https://portfolio.evan-home.fr/identite/cv-evan-de-abreu.pdf)
+## Expérience en banque
 
----
-
-## Projets techniques
-
-Projets personnels, exploités sur mon infrastructure. Le code reste dans ma forge privée ; chaque fiche présente le besoin, l'architecture, mes choix et l'état réel.
-
-| Projet | En bref |
+| Poste | Missions |
 |---|---|
-| **[Evan Infrastructure Center](https://github.com/evan-de-abreu/projets-infrastructure/blob/main/fiches/evan-infrastructure-center.md)** | Supervision et inventaire en lecture seule : Proxmox VE, PBS, Docker, reverse proxy, DNS, NAS.<br>🟢 En production |
-| **[Homelab Proxmox VE](https://github.com/evan-de-abreu/homelab-infrastructure)** | 53 instances au 21/12/2026 (42 LXC, 11 VM dont 2 modèles) : DNS, reverse proxy TLS, authentification, sauvegardes.<br>🟢 En exploitation |
-| **[Evan Knowledge Center](https://github.com/evan-de-abreu/projets-infrastructure/blob/main/fiches/evan-knowledge-center.md)** | Documentation centralisée et publication signée vers des assistants IA (MCP).<br>🟢 En production |
-| **[Evan AI Studio](https://github.com/evan-de-abreu/projets-infrastructure/blob/main/fiches/evan-ai-studio.md)** | Inférence de modèles IA locaux, distribuée entre Linux et un poste GPU Windows.<br>🟢 En production |
-| **[Agent Command Center](https://github.com/evan-de-abreu/projets-infrastructure/blob/main/fiches/agent-command-center.md)** | Orchestration d'agents IA : serveur central, worker en mTLS, audit.<br>🟢 En production · 🧪 évolutions en test |
-| **[Evan Job Center](https://github.com/evan-de-abreu/projets-infrastructure/blob/main/fiches/evan-job-center.md)** | Collecte, déduplication et qualification d'offres d'emploi IT.<br>🟢 En production |
-| **[Local LLM Quality Benchmark](https://github.com/evan-de-abreu/projets-infrastructure/blob/main/fiches/local-llm-benchmark.md)** | Protocole de test reproductible pour évaluer des modèles locaux.<br>🧪 Qualification en cours |
+| **Ingénieur infrastructure Middleware**<br>BP²I, groupe BNP Paribas<br>*2024 – 2026, alternance* | Administration et maintien en condition opérationnelle d'IBM WebSphere et Liberty. Déploiement de fixpacks, remédiation des vulnérabilités, appui aux équipes de développement et de production. |
+| **Administrateur systèmes**<br>Crédit Agricole d'Île-de-France<br>*2023 – 2024, alternance* | Installation, configuration et sécurisation des systèmes. Maintenance du réseau, assistance aux utilisateurs. |
+| **Support informatique**<br>Banque de France<br>*2020 – 2022, alternance* | Masterisation et déploiement des postes. Gestion du parc et des droits applicatifs. |
 
-**Ma méthode, avec des assistants IA.** Le code de ces projets est en grande partie produit avec des assistants IA. Je définis le besoin, l'architecture et les permissions, je relis, je teste, je déploie et j'exploite.
+## Projets phares
 
-## Mon homelab
+Trois projets personnels en service, présentés comme des études de cas techniques. Leur code source reste privé, dans ma forge Git.
 
-| Domaine | En service |
-|---|---|
-| Virtualisation | Proxmox VE 9, conteneurs LXC, machines virtuelles KVM |
-| Réseau | DNS interne (Technitium), reverse proxy TLS (Zoraxy), VPN |
-| Sécurité | Authentification centralisée (Authelia), laboratoire segmenté à la demande |
-| Sauvegarde | Proxmox Backup Server vers un NAS |
-| Services | Docker, forge Git Forgejo, supervision |
+### [Evan Infrastructure Center](https://github.com/evan-de-abreu/projets-infrastructure/blob/main/fiches/evan-infrastructure-center.md)
 
-➡️ [Architecture et détails du homelab](https://github.com/evan-de-abreu/homelab-infrastructure)
+<img src="assets/etats/production.svg" alt="Production" height="20"> **Supervision unifiée en lecture seule.** Proxmox VE, sauvegardes, Docker, reverse proxy, DNS et NAS dans un seul tableau de bord : dix sources, toutes saines au relevé du 21/12/2026. La plateforme est conçue pour fonctionner en lecture seule sur ces sources, et chaque donnée affiche son âge.
 
-## Compétences techniques
+### [Homelab Proxmox VE](https://github.com/evan-de-abreu/homelab-infrastructure)
 
-### Exploitées actuellement ou en entreprise
+<img src="assets/etats/production.svg" alt="Production" height="20"> **53 instances sur un hôte** (42 conteneurs LXC, 11 VM dont 2 modèles, relevé du 22/12/2026). DNS interne, reverse proxy TLS, authentification pour les services qui l'exigent, VPN, forge Git et sauvegardes programmées vers un NAS.
 
-| Domaine | En entreprise | Sur mes projets personnels |
+### [Evan Knowledge Center](https://github.com/evan-de-abreu/projets-infrastructure/blob/main/fiches/evan-knowledge-center.md)
+
+<img src="assets/etats/production.svg" alt="Production" height="20"> **Le contexte de mes projets, transmis d'une IA à l'autre.** Chaque agent rédige un rapport de fin de mission. Les autres assistants le lisent par un serveur MCP ou dans Google Docs, sans accès direct à mon coffre de notes. La validation humaine avant publication est en cours de qualification.
+
+### Autres projets
+
+| Projet | En bref | État |
+|---|---|---|
+| [Evan AI Studio](https://github.com/evan-de-abreu/projets-infrastructure/blob/main/fiches/evan-ai-studio.md) | Modèles IA locaux : service Linux relié à un poste GPU Windows sans port entrant | <img src="assets/etats/production.svg" alt="Production" height="20"> |
+| [Agent Command Center](https://github.com/evan-de-abreu/projets-infrastructure/blob/main/fiches/agent-command-center.md) | Pilotage d'agents IA : serveur central, worker en mTLS, audit | <img src="assets/etats/production.svg" alt="Production" height="20"> |
+| [Evan Job Center](https://github.com/evan-de-abreu/projets-infrastructure/blob/main/fiches/evan-job-center.md) | Collecte et qualification d'offres d'emploi IT | <img src="assets/etats/production.svg" alt="Production" height="20"> |
+| [Local LLM Quality Benchmark](https://github.com/evan-de-abreu/projets-infrastructure/blob/main/fiches/local-llm-benchmark.md) | Tests reproductibles de modèles IA locaux | <img src="assets/etats/qualification.svg" alt="Qualification" height="20"> |
+
+## Compétences
+
+<img src="assets/badges/websphere.svg" alt="IBM WebSphere" height="28">
+<img src="assets/badges/liberty.svg" alt="Liberty" height="28">
+<img src="assets/badges/proxmox.svg" alt="Proxmox VE" height="28">
+<img src="assets/badges/linux.svg" alt="Linux et Debian" height="28">
+<img src="assets/badges/docker.svg" alt="Docker" height="28">
+<img src="assets/badges/dns.svg" alt="DNS" height="28">
+<img src="assets/badges/tls.svg" alt="TLS et mTLS" height="28">
+<img src="assets/badges/ansible.svg" alt="Ansible" height="28">
+<img src="assets/badges/powershell.svg" alt="PowerShell" height="28">
+<img src="assets/badges/bash.svg" alt="Bash" height="28">
+<img src="assets/badges/python.svg" alt="Python" height="28">
+<img src="assets/badges/git.svg" alt="Git" height="28">
+
+| Domaine | En entreprise | Sur mon infrastructure |
 |---|---|---|
 | Middleware | IBM WebSphere, Liberty | Nginx |
-| Systèmes | Administration et sécurisation de systèmes, déploiement de postes | Linux / Debian, systemd, comptes de service Windows |
-| Virtualisation et conteneurs | | Proxmox VE, LXC, KVM, Docker |
-| Réseau et sécurité | Maintenance réseau, remédiation de vulnérabilités | DNS, reverse proxy, TLS / mTLS, VPN, nftables, Authelia |
+| Systèmes | Administration, sécurisation, déploiement de postes | Debian, systemd, comptes de service Windows |
+| Virtualisation | | Proxmox VE, KVM, LXC, Docker |
+| Réseau et sécurité | Maintenance réseau, remédiation de vulnérabilités | DNS, reverse proxy, TLS et mTLS, VPN, nftables, Authelia |
 | Exploitation | Maintien en condition opérationnelle, fixpacks, support | Sauvegarde PBS, supervision, retour arrière documenté |
-| Automatisation | | Bash, PowerShell, Python, Ansible, n8n, Git |
-| Intégration et données | | API REST, TypeScript, SQLite, PostgreSQL, MCP |
+| Automatisation | | Ansible, PowerShell, Bash, Python, n8n, Git |
 
-### Expérimentées ou étudiées précédemment
+<details>
+<summary>Outils expérimentés ou étudiés, hors infrastructure active</summary>
 
-Ces outils ne font pas partie de mon infrastructure active.
+- **Supervision et journaux** : Grafana, InfluxDB, Uptime Kuma, Zabbix, Checkmk, Loki
+- **Sécurité** : Wazuh, pfSense, OPNsense, CrowdSec
+- **Inventaire et automatisation** : NetBox, PatchMon, Semaphore, OpenTofu
+- **Autres hyperviseurs abordés** : VMware, Nutanix, Hyper-V
 
-| Domaine | Outils |
-|---|---|
-| Supervision et journaux | Grafana, InfluxDB, Uptime Kuma, Zabbix, Checkmk, Loki |
-| Sécurité | Wazuh, pfSense, OPNsense, CrowdSec |
-| Inventaire et automatisation | NetBox, PatchMon, Semaphore, OpenTofu |
+</details>
 
-Autres environnements abordés au cours de mon parcours : VMware, Nutanix, Hyper-V.
+## Ma méthode avec les assistants IA
 
-## Expériences professionnelles
+Le code de mes projets est en grande partie produit avec des assistants IA. Je ne me présente pas comme développeur. Mon travail porte sur ce qui entoure ce code :
 
-### Ingénieur infrastructure Middleware · BP²I (groupe BNP Paribas)
-*Septembre 2024 – Août 2026 · alternance*
-
-- Administration et maintien en condition opérationnelle des environnements IBM WebSphere et Liberty.
-- Déploiement de fixpacks et remédiation des vulnérabilités.
-- Accompagnement des équipes de développement et de production.
-
-### Administrateur systèmes · Crédit Agricole d'Île-de-France
-*Septembre 2023 – Août 2024 · alternance*
-
-- Administration et maintenance des infrastructures, maintien du réseau.
-- Installation, configuration et sécurisation des systèmes.
-- Assistance aux utilisateurs et veille technologique.
-
-### Support informatique · Banque de France
-*Septembre 2020 – Août 2022 · alternance*
-
-- Masterisation et déploiement des postes de travail.
-- Gestion du parc et des droits applicatifs.
-- Support aux utilisateurs.
+- **Architecture** : le besoin, le découpage et les choix techniques.
+- **Sécurité** : les permissions, l'isolation et ce qu'un service n'a pas le droit de faire.
+- **Intégration et qualification** : la relecture, les tests et la recette sur l'infrastructure réelle.
+- **Exploitation** : le déploiement, la supervision, la sauvegarde et le retour arrière.
 
 ## Formation
 
 | Diplôme | Période |
 |---|---|
-| **Bac+5** Architecte des systèmes d'information<br>INSTA Paris | 2024 – 2026 |
-| **Bac+3** Administrateur d'infrastructures sécurisées<br>CFA INSTA Paris | 2023 – 2024 |
-| **BTS SIO**, option SISR<br>CFA INSTA Paris | 2020 – 2022 |
+| **Bac+5** Architecte des systèmes d'information, INSTA Paris | 2024 – 2026 |
+| **Bac+3** Administrateur d'infrastructures sécurisées, CFA INSTA Paris | 2023 – 2024 |
+| **BTS SIO**, option SISR, CFA INSTA Paris | 2020 – 2022 |
 
-## Contact
+---
 
-Un poste en infrastructure, systèmes ou production ? Écrivez-moi sur [LinkedIn](https://www.linkedin.com/in/evan-de-abreu-6a2459182).
+Un poste en infrastructure, systèmes ou production ? [Écrivez-moi sur LinkedIn](https://www.linkedin.com/in/evan-de-abreu-6a2459182).
