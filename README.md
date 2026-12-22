@@ -2,7 +2,6 @@
 
 Profil junior, diplômé **Bac+5** en architecture des systèmes d'information, avec **près de cinq ans d'alternance en banque** : BNP Paribas (BP²I), Crédit Agricole d'Île-de-France, Banque de France. J'y suis passé du support utilisateur à l'administration middleware. Chez moi, j'exploite une infrastructure complète sous Proxmox VE.
 
-**Je recherche un CDI en Île-de-France** : infrastructure, administration systèmes, production informatique ou middleware.
 
 <a href="https://portfolio.evan-home.fr/"><img src="assets/liens/portfolio.svg" alt="Portfolio" height="38"></a>
 <a href="https://www.linkedin.com/in/evan-de-abreu-6a2459182"><img src="assets/liens/linkedin.svg" alt="LinkedIn" height="38"></a>
